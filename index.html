@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>doamna.chiajna • Instagram istoric</title>
+<style>
+:root{--bg:#fafafa;--card:#fff;--ink:#262626;--muted:#8e8e8e;--line:#dbdbdb;--blue:#0095f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.top{height:60px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:5}
+.topin{width:min(975px,100%);padding:0 18px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Georgia,serif;font-size:27px;font-weight:bold;letter-spacing:-1.3px}.topnote{font-size:12px;color:var(--muted)}
+main{max-width:935px;margin:28px auto;padding:0 22px}
+.profile{display:grid;grid-template-columns: minmax(110px,1fr) 2fr;gap:35px;align-items:center;padding:10px 0 42px}
+.avatar{width:150px;height:150px;border-radius:50%;padding:4px;border:2px solid #d5a24a;margin:auto}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.username{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:18px}
+.username h1{font-size:20px;font-weight:400;margin:0}
+.follow{background:var(--blue);color:#fff;border:0;border-radius:7px;padding:7px 18px;font-weight:600}
+.stats{display:flex;gap:38px;margin-bottom:17px;font-size:15px}.stats b{font-weight:650}
+.bio{font-size:14px;line-height:1.55}.bio strong{display:block}
+.tabs{border-top:1px solid var(--line);display:flex;justify-content:center;gap:55px;height:53px;align-items:center;color:var(--muted);font-size:11px;letter-spacing:1px}
+.tabs .active{color:var(--ink);border-top:1px solid var(--ink);height:53px;display:flex;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.post{position:relative;aspect-ratio:1/1;overflow:hidden;background:#ddd;cursor:pointer;border:0;padding:0}
+.post img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.post:hover img{transform:scale(1.04)}
+.post .overlay{position:absolute;inset:0;background:#0007;color:#fff;display:flex;align-items:center;justify-content:center;opacity:0;transition:.2s;font-weight:600;font-size:14px;text-align:center;padding:15px}
+.post:hover .overlay,.post:focus .overlay{opacity:1}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:35px 0 25px}
+.modal{position:fixed;inset:0;background:#000b;z-index:10;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}.dialog{width:min(900px,100%);background:#fff;display:grid;grid-template-columns:1.15fr .85fr;max-height:90vh;position:relative}
+.dialog img{width:100%;height:100%;max-height:85vh;object-fit:cover;background:#ddd}
+.details{padding:22px;display:flex;flex-direction:column;min-height:300px}
+.detailhead{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:15px;font-size:14px;font-weight:600}
+.mini{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.caption{font-size:14px;line-height:1.6;padding-top:18px}.caption b{margin-right:5px}
+.date{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-top:18px}
+.close{position:absolute;right:-42px;top:-8px;color:#fff;background:none;border:0;font-size:35px;cursor:pointer}
+.nav{display:flex;justify-content:space-between;margin-top:auto;padding-top:25px}
+.nav button{border:0;background:none;color:var(--blue);font-weight:600;cursor:pointer;padding:8px}
+@media(max-width:650px){main{margin:15px auto;padding:0 8px}.profile{gap:15px;grid-template-columns:105px 1fr;padding-bottom:25px}.avatar{width:85px;height:85px}.username{gap:8px;margin-bottom:12px}.username h1{font-size:18px}.stats{gap:15px;font-size:12px;margin-bottom:10px}.bio{font-size:12px}.tabs{gap:35px}.grid{gap:2px}.dialog{grid-template-columns:1fr;max-height:92vh;overflow:auto}.dialog img{height:43vh;max-height:43vh}.details{min-height:260px;padding:16px}.close{right:4px;top:2px;text-shadow:0 1px 5px #000}.topnote{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><div class="logo">Instagram</div><div class="topnote">O pagină de istorie în format social</div><div aria-hidden="true">⌕　♡　☰</div></div></header>
+<main>
+<section class="profile">
+ <div class="avatar"><img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=400&auto=format&fit=crop" alt="Portret artistic de epocă"></div>
+ <div>
+  <div class="username"><h1>doamna.chiajna</h1><button class="follow" onclick="this.textContent=this.textContent==='Urmărești'?'Urmărește':'Urmărești'">Urmărește</button><span>•••</span></div>
+  <div class="stats"><span><b>9</b> postări</span><span><b>Secolul XVI</b></span><span><b>Țara Românească</b></span></div>
+  <div class="bio"><strong>Doamna Chiajna</strong> Fiica lui Petru Rareș și soția domnitorului Mircea Ciobanul.<br>O femeie influentă în politica Țării Românești.<br><span style="color:#8e8e8e">Profil istoric • postări inspirate din evenimente documentate</span></div>
+ </div>
+</section>
+<div class="tabs"><span class="active">▦ POSTĂRI</span><span>▤ ARHIVĂ</span><span>♙ DESPRE</span></div>
+<section class="grid" id="grid" aria-label="Postările profilului">
+<button class="post" data-i="0"><img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800&auto=format&fit=crop" alt="Portret de epocă"><span class="overlay">1 · Origini și familie</span></button>
+<button class="post" data-i="1"><img src="https://images.unsplash.com/photo-1590075865003-e48277faa558?w=800&auto=format&fit=crop" alt="Castel medieval"><span class="overlay">2 · O familie domnească</span></button>
+<button class="post" data-i="2"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&auto=format&fit=crop" alt="Interior istoric"><span class="overlay">3 · Căsătoria cu Mircea Ciobanul</span></button>
+<button class="post" data-i="3"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&auto=format&fit=crop" alt="Cetate medievală"><span class="overlay">4 · Curtea domnească</span></button>
+<button class="post" data-i="4"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&auto=format&fit=crop" alt="Peisaj istoric"><span class="overlay">5 · O mamă și o dinastie</span></button>
+<button class="post" data-i="5"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&auto=format&fit=crop" alt="Sală de castel"><span class="overlay">6 · Văduvia și lupta pentru putere</span></button>
+<button class="post" data-i="6"><img src="https://images.unsplash.com/photo-1520637836862-4d197d17c34a?w=800&auto=format&fit=crop" alt="Manuscris vechi"><span class="overlay">7 · Exilul și încercarea revenirii</span></button>
+<button class="post" data-i="7"><img src="https://images.unsplash.com/photo-1514894780887-121968d00567?w=800&auto=format&fit=crop" alt="Oraș vechi"><span class="overlay">8 · Ultimii ani</span></button>
+<button class="post" data-i="8"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&auto=format&fit=crop" alt="Cetate în munți"><span class="overlay">9 · Moștenirea istorică</span></button>
+</section>
+<footer>O reconstrucție educativă inspirată de interfața Instagram. Imaginile sunt ilustrative, nu portrete autentificate.</footer>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Detalii postare">
+ <div class="dialog"><button class="close" id="close" aria-label="Închide">×</button><img id="big" src="" alt=""><div class="details"><div class="detailhead"><img class="mini" src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=100&auto=format&fit=crop" alt=""> doamna.chiajna</div><div class="caption" id="caption"></div><div class="date" id="date"></div><div class="nav"><button id="prev">← Înapoi</button><button id="next">Înainte →</button></div></div></div>
+</div>
+<script>
+const posts=[
+{title:"Origini și familie",date:"Începutul secolului al XVI-lea",text:"Chiajna a fost fiica lui Petru Rareș, domn al Moldovei, și a doamnei Elena. Prin naștere, era legată de una dintre familiile domnești importante ale vremii."},
+{title:"O familie domnească",date:"Secolul al XVI-lea",text:"Originea sa i-a oferit un loc aparte în lumea politică a celor două țări române. Legăturile de familie aveau un rol esențial în alianțele și succesiunile din epocă."},
+{title:"Căsătoria cu Mircea Ciobanul",date:"În jurul anului 1545",text:"Chiajna s-a căsătorit cu Mircea Ciobanul, care a devenit domn al Țării Românești. Căsătoria a legat-o direct de conducerea țării și de viața curții domnești."},
+{title:"Curtea domnească",date:"Mijlocul secolului al XVI-lea",text:"În timpul domniei lui Mircea Ciobanul, Chiajna a trăit în centrul vieții politice de la curte. Influența ei avea să devină și mai vizibilă după moartea soțului."},
+{title:"O mamă și o dinastie",date:"Anii 1550–1560",text:"Chiajna a avut mai mulți copii cu Mircea Ciobanul. După dispariția soțului, apărarea drepturilor fiilor săi la tron a devenit o preocupare majoră."},
+{title:"Văduvia și lupta pentru putere",date:"După 1559",text:"După moartea lui Mircea Ciobanul, Chiajna a acționat pentru a-și susține fiul, Petru cel Tânăr, pe tronul Țării Românești. A fost o perioadă de rivalități și schimbări politice."},
+{title:"Exilul și încercarea revenirii",date:"A doua jumătate a secolului al XVI-lea",text:"Înfruntările politice au dus la pierderea influenței și la îndepărtarea Chiajnei de la conducerea treburilor țării. A continuat să caute sprijin pentru familia sa."},
+{title:"Ultimii ani",date:"Spre sfârșitul secolului al XVI-lea",text:"Informațiile despre ultimii ani ai Chiajnei sunt mai puțin clare decât cele despre perioada în care familia sa a fost implicată direct în domnie. Sursele istorice trebuie citite cu atenție."},
+{title:"Moștenirea istorică",date:"Memoria posterității",text:"Doamna Chiajna a rămas o figură puternică și controversată a secolului al XVI-lea: fiică de domn, soție de domn și mamă preocupată de destinul politic al fiilor săi."}
+];
+const modal=document.getElementById('modal'),big=document.getElementById('big'),caption=document.getElementById('caption'),date=document.getElementById('date');
+let current=0;
+function show(i){current=(i+posts.length)%posts.length;const p=posts[current],img=document.querySelector('[data-i="'+current+'"] img');big.src=img.src;big.alt=p.title;caption.innerHTML='<b>doamna.chiajna</b> '+p.text;date.textContent=p.date;modal.classList.add('open')}
+document.querySelectorAll('.post').forEach(el=>el.addEventListener('click',()=>show(Number(el.dataset.i))));
+document.getElementById('close').onclick=()=>modal.classList.remove('open');
+document.getElementById('prev').onclick=()=>show(current-1);
+document.getElementById('next').onclick=()=>show(current+1);
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open');if(e.key==='ArrowRight'&&modal.classList.contains('open'))show(current+1);if(e.key==='ArrowLeft'&&modal.classList.contains('open'))show(current-1)});
+</script>
+</body></html>
